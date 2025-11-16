@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "460731973504",
+    "project_id": "appdoacaotutorial-3ca65",
+    "storage_bucket": "appdoacaotutorial-3ca65.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:460731973504:android:64c4e1da570b23cb7bcb65",
+        "android_client_info": {
+          "package_name": "com.example.appdoacao"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDmyBA9-gH-CoxELMsx9VLSbLgPyynTiN0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
